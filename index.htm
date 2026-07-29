@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>uismode</title>
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+    <link rel="stylesheet" href="stayl.css">
+</head>
+
+<body>
+
+    <!-- ===== الهيدر: شعار + قائمة تنقل + بروفايل المستخدم ===== -->
+    <header>
+        <div class="container">
+            <!-- شعار الموقع uismode -->
+            <h2 class="logo">uis <span class="logo1">mode</span> </h2>
+
+            <!-- روابط التنقل الرئيسية -->
+            <ul>
+                <a href="">Tournaments</a>
+                <a href="">Ladder</a>
+                <a href="">Shop</a>
+                <a href="">Community</a>
+                <a href="">Stream</a>
+
+            </ul>
+
+            <!-- صندوق اليمين: اسم المستخدم + صورة البروفايل + زر القائمة للموبايل -->
+            <div class="end">
+                <h4>Yavuz Yolbir</h4>
+                <img class="emg" src="emg/ProfileImage.svg" alt="">
+
+
+
+                <button class="nav-bars">
+                    <i class="fa-solid fa-bars"></i>
+                </button>
+
+
+            </div>
+        </div>
+    </header>
+
+    <!-- ===== قسم الـ Hero: العنوان الرئيسي + بطاقة البطولة القادمة ===== -->
+    <main class="farst">
+
+        <!-- الجزء اليساري: العنوان + الوصف + صورة الشخصية -->
+        <div class="content">
+            <h1 class="text-leder">ALL THE HINGES ARE <br> fighits</h1>
+            <p>Hurry to join in the greatest Valorant tournament <br> of all time. Fight till the end and get the reward
+            </p>
+            <img src="emg/ChracterImage.svg" alt="">
+
+        </div>
+
+        <!-- الجزء اليميني: بطاقة تفاصيل البطولة القادمة -->
+        <div class="card">
+
+            <div class="tournament-block">
+
+                <!-- صف التاريخ + صورة الفيديو المصغرة -->
+                <div class="tournament-card">
+                    <!-- عمود التاريخ: الشهر / اليوم / العد التنازلي -->
+                    <div class="date-col">
+                        <div class="month">MARCH</div>
+                        <div class="day">02</div>
+                        <div class="time">14:32:38</div>
+                    </div>
+                    <!-- صورة الفيديو المصغرة مع زر التشغيل -->
+                    <div class="thumb">
+                        <img src="emg/VideoImage.svg" alt="">
+                        <div class="play">▶</div>
+                    </div>
+                </div>
+
+                <!-- زر الانضمام للبطولة -->
+                <div class="join">JOIN TOURNAMENT →</div>
+
+                <!-- تسمية نوع البطولة -->
+                <div class="card-label">VALORANT TOURNAMENT</div>
+            </div>
+
+
+        </div>
+
+
+    </main>
+
+
+    <!-- ===== قسم البطولات الشائعة (4 كروت بألوان مختلفة) ===== -->
+    <section class="tournaments-section">
+
+        <!-- عنوان القسم + رابط عرض الكل -->
+        <div class="tournaments-header">
+            <h2>Popular Tournaments</h2>
+            <a href="#" class="view-all">VIEW ALL</a>
+    </div>
+
+    <!-- شبكة الكروت الأربعة (4 أعمدة) -->
+    <div class="tournaments-grid">
+
+        <!-- كارد 1: League of Legends -->
+        <div class="t-card green-light">
+            <img src="emg/Character (2).svg" alt="League of Legends" class="t-card-img">
+            <div class="t-card-body">
+                <h3>Path<br>To Power</h3>
+                <p>League of Legends</p>
+            </div>
+            <div class="t-card-stats">
+                <div class="t-stat"><span class="label">Entry</span><span>Free</span></div>
+                <div class="t-stat"><span class="label">Mode</span><span>1V1</span></div>
+                <div class="t-stat"><span class="label">Prize</span><span>$650</span></div>
+                <button class="t-join">JOIN <span>→</span></button>
+            </div>
+        </div>
+
+        <!-- كارد 2: PUBG -->
+        <div class="t-card cream">
+            <img src="emg/Character (3).svg" alt="PUBG" class="t-card-img">
+            <div class="t-card-body">
+                <h3>Dutiful<br>Deathmatch</h3>
+                <p>Playerunknown's<br>Battlegrounds</p>
+            </div>
+            <div class="t-card-stats">
+                <div class="t-stat"><span class="label">Entry</span><span>Free</span></div>
+                <div class="t-stat"><span class="label">Mode</span><span>2V2</span></div>
+                <div class="t-stat"><span class="label">Prize</span><span>$50</span></div>
+                <button class="t-join">JOIN <span>→</span></button>
+            </div>
+        </div>
+
+        <!-- كارد 3: Valorant -->
+        <div class="t-card green-dark">
+            <img src="emg/Character (4).svg" alt="Valorant" class="t-card-img">
+            <div class="t-card-body">
+                <h3>Open Fire<br>All Stars</h3>
+                <p>Valorant</p>
+            </div>
+            <div class="t-card-stats">
+                <div class="t-stat"><span class="label">Entry</span><span>Free</span></div>
+                <div class="t-stat"><span class="label">Mode</span><span>2V2</span></div>
+                <div class="t-stat"><span class="label">Prize</span><span>$200</span></div>
+                <button class="t-join">JOIN <span>→</span></button>
+            </div>
+        </div>
+
+        <!-- كارد 4: CS:GO -->
+        <div class="t-card olive">
+            <img src="emg/Character (5).svg" alt="CS:GO" class="t-card-img">
+            <div class="t-card-body">
+                <h3>CYL<br>CSGO</h3>
+                <p>Counter Strike<br>Global Offensive</p>
+            </div>
+            <div class="t-card-stats">
+                <div class="t-stat"><span class="label">Entry</span><span>Free</span></div>
+                <div class="t-stat"><span class="label">Mode</span><span>5V5</span></div>
+                <div class="t-stat"><span class="label">Prize</span><span>$30</span></div>
+                <button class="t-join">JOIN <span>→</span></button>
+            </div>
+        </div>
+
+    </div>
+
+    </section>
+
+
+    <!-- ===== قسم "العب أفضل لعبة واجمع الجوائز" ===== -->
+    <section class="games-section">
+
+        <!-- الجزء النصي: عنوان + وصف + زر تصفح الألعاب -->
+        <div class="games-text">
+
+            <h2>PLAY YOUR BEST GAME AND<br>COLLECT REWARDS</h2>
+
+            <p>
+                Aenean non vulputate quam, eu dictum est. Aliquam erat volutpat.
+                Suspendisse bibendum felis ullamcorper mauris ullamcorper
+            </p>
+
+            <button class="browse-btn">BROWSE ALL GAMES</button>
+
+        </div>
+
+        <!-- أغطية الألعاب الثلاثة المتراصة (FIFA / League of Legends / Valorant) -->
+        <div class="games-covers">
+
+            <div class="cover-card cover-1">
+                <img src="emg/image 22 (1).png" alt="FIFA 23">
+            </div>
+
+            <div class="cover-card cover-2">
+                <img src="emg/image 22.svg" alt="League of Legends">
+            </div>
+
+            <div class="cover-card cover-3">
+                <img src="emg/image 22 (1).svg" alt="Valorant">
+            </div>
+
+        </div>
+
+    </section>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    </body>
+
+
+</html>
